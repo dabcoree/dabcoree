@@ -15,4 +15,4 @@ Trabalho com gestão de inventário e operações logísticas. Desenvolvo ferram
 
 **[Finance Control](https://github.com/dabcoree/controle-financeiro)** é uma aplicação web de finanças pessoais com lançamentos, planejamento, metas e relatórios. O código mostra como organizei a interface em JavaScript, os gráficos com Chart.js e a integração com Supabase.
 
-[LinkedIn](https://www.linkedin.com/in/davidbarreto714) · [Repositórios públicos](https://github.com/dabcoree?tab=repositories)
+[Portfólio](https://davidbarreto714.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/davidbarreto714) · [Repositórios públicos](https://github.com/dabcoree?tab=repositories)
